@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Sistema de Facturación</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📄 Sistema de Registro de Facturas</h1>
+</header>
+
+<div class="container">
+
+    <section class="form-section">
+        <h2>Nueva Factura</h2>
+
+        <div class="grid">
+            <input type="text" id="cliente" placeholder="Nombre del cliente">
+            <input type="date" id="fecha">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nombre</th>
+                    <th>Precio</th>
+                    <th>Cantidad</th>
+                    <th>Subtotal</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody id="tablaArticulos"></tbody>
+        </table>
+
+        <button onclick="agregarFila()">Agregar artículo</button>
+        
+
+        <h3>Total: $<span id="total">0.00</span></h3>
+
+        <div class="buttons">
+            <button class="guardar" onclick="guardarFactura()">Guardar factura</button>
+            <button class="print" onclick="window.print()">Imprimir</button>
+            <button onclick="limpiarFormulario()">Cancelar</button>
+        </div>
+    </section>
+
+    <section>
+        <h2>Historial de Facturas</h2>
+        <ul id="historial"></ul>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
